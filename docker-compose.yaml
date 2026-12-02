@@ -21,10 +21,10 @@ services:
       MB_DB_PASS: password
       MB_DB_HOST: db
     depends_on:
-    - db
+      - db
   app:
     build: .
-    ports: 
+    ports:
       - 3000:3000
     environment:
       - NODE_ENV=production
