@@ -12,28 +12,24 @@
   },
   "dependencies": {
     "@iframe-resizer/react": "5.5.9",
-    "next": "16.2.10",
-    "react": "19.2.7",
-    "react-dom": "19.2.7",
-    "zod": "4.4.3"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.4",
-    "@tailwindcss/postcss": "4.3.3",
-    "@types/node": "26.1.1",
-    "@types/react": "19.2.17",
-    "@types/react-dom": "19.2.3",
-    "gitmoji-cli": "9.7.0",
-    "sass": "1.101.3",
+    "@biomejs/biome": "2.6.9",
+    "@tailwindcss/postcss": "4.3.5",
+    "@tsconfig/next": "^2.0.7",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "26.6.10",
+    "@types/react": "19.3.2",
+    "@types/react-dom": "19.3.0",
+    "sass": "1.108.2",
     "tailwindcss": "4",
-    "typescript": "5.9.3"
+    "typescript": "7.0.2"
   },
-  "optionalDependencies": {
-    "@tailwindcss/oxide-linux-x64-gnu": "4.3.3",
-    "lightningcss-linux-x64-gnu": "1.33.0"
-  },
-  "overrides": {
-    "@types/react": "19.2.17",
-    "@types/react-dom": "19.2.3"
+  "engines": {
+    "node": "^26.13.0"
   }
 }
